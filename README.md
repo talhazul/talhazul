@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Talha Zulfiqar 👋
 
-<!--
-**talhazul/talhazul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web designer & developer · Founder of [Hey Teck](https://heyteck.com)**
 
-Here are some ideas to get you started:
+I design and build fast, mobile-friendly websites that help small businesses look professional and get more enquiries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+🎨 Website design & UI/UX · 🛠️ Web development · 🔍 SEO & Google Ads · 📣 Social media & digital marketing
+
+## Selected work
+
+AeroCare · Kiley Management · Bom Creative · Foto Staging
+
+→ [See the full portfolio](https://heyteck.com)
+
+## Working with me
+
+⭐ 5.0 rating from 33 reviews on Wix Studio · 50 completed projects
+
+🌐 [heyteck.com](https://heyteck.com)
+
+## Skills
+
+UI/UX Design · Branding · Social Media Marketing · Web Development · SEO · Google Ads
