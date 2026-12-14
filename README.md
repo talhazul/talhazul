@@ -4,6 +4,8 @@
 
 I design and build fast, mobile-friendly websites that help small businesses look professional and get more enquiries.
 
+[![Website](https://img.shields.io/badge/Website-heyteck.com-F97316?style=for-the-badge)](https://heyteck.com) [![Email](https://img.shields.io/badge/Email-info.heyteck%40gmail.com-F97316?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info.heyteck@gmail.com)
+
 ## What I do
 
 🎨 Website design & UI/UX · 🛠️ Web development · 🔍 SEO & Google Ads · 📣 Social media & digital marketing
@@ -17,6 +19,8 @@ AeroCare · Kiley Management · Bom Creative · Foto Staging
 ## Working with me
 
 ⭐ 5.0 rating from 33 reviews on Wix Studio · 50 completed projects
+
+📧 [info.heyteck@gmail.com](mailto:info.heyteck@gmail.com)
 
 🌐 [heyteck.com](https://heyteck.com)
 
