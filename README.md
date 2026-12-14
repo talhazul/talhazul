@@ -4,7 +4,7 @@
 
 I design and build fast, mobile-friendly websites that help small businesses look professional and get more enquiries.
 
-[![Website](https://img.shields.io/badge/Website-heyteck.com-F97316?style=for-the-badge)](https://heyteck.com) [![Email](https://img.shields.io/badge/Email-info.heyteck%40gmail.com-F97316?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info.heyteck@gmail.com)
+[![Website](https://img.shields.io/badge/Website-heyteck.com-F97316?style=for-the-badge)](https://heyteck.com) [![Email](https://img.shields.io/badge/Email-info.heyteck%40gmail.com-F97316?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info.heyteck@gmail.com) [![Book a call](https://img.shields.io/badge/Book%20a%20call-Calendly-F97316?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/heyteck/review)
 
 ## What I do
 
@@ -19,6 +19,8 @@ AeroCare · Kiley Management · Bom Creative · Foto Staging
 ## Working with me
 
 ⭐ 5.0 rating from 33 reviews on Wix Studio · 50 completed projects
+
+📅 [Book a free review call](https://calendly.com/heyteck/review)
 
 📧 [info.heyteck@gmail.com](mailto:info.heyteck@gmail.com)
 
